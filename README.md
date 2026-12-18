@@ -2,8 +2,7 @@
 
 **An AI interviewer that asks why.** You write what you want to understand and share one link. Kyun chats with each person, asks a follow-up when an answer is vague, and then shows the common reasons with the exact words people used.
 
-**Live app:** LIVE_URL_HERE  
-**Demo video:** VIDEO_URL_HERE
+**Live app:** https://assignment8-neon.vercel.app/  
 
 <!-- SCREENSHOTS -->
 
