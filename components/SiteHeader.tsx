@@ -4,7 +4,7 @@ export function SiteHeader() {
   return (
     <header className="site-header">
       <Link href="/" className="wordmark">
-        Kyun<span lang="hi">क्यों?</span>
+        AskWhy
       </Link>
       <nav>
         <Link href="/studies">My studies</Link>

@@ -11,13 +11,13 @@ export default function Home() {
           <div>
             <h1>Find out why people do what they do</h1>
             <p className="lead">
-              Kyun interviews people for you over chat. When an answer is vague, it asks why. Then it shows you the common
+              AskWhy interviews people for you over chat. When an answer is vague, it asks why. Then it shows you the common
               reasons, with the exact words people used.
             </p>
             <NewStudyForm />
           </div>
 
-          <figure className="compare" aria-label="Example of a form answer next to a Kyun interview">
+          <figure className="compare" aria-label="Example of a form answer next to an AskWhy interview">
             <div className="compare-form">
               <p className="compare-label">What a form tells you</p>
               <p>Do you eat breakfast in the mess?</p>
@@ -28,7 +28,7 @@ export default function Home() {
               </ul>
             </div>
             <div className="compare-chat">
-              <p className="compare-label">What Kyun finds out</p>
+              <p className="compare-label">What AskWhy finds out</p>
               <p className="asked">Subah breakfast ka kya scene rehta hai?</p>
               <p className="said">Rarely jaata hoon yaar</p>
               <p className="asked">Rarely kyun? Last time kya hua tha?</p>
@@ -62,7 +62,7 @@ export default function Home() {
           <div>
             <h2>Every quote is checked</h2>
             <p>
-              AI can make up quotes. Kyun looks for each one in the person’s actual answer and removes it if the words are
+              AI can make up quotes. AskWhy looks for each one in the person’s actual answer and removes it if the words are
               not there. People are counted by the software too, so the numbers are never the AI’s guess.
             </p>
             <Link href="/r/sample" className="button secondary">

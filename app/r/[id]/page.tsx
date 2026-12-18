@@ -18,7 +18,7 @@ export default async function PublicReportPage({ params }: PageProps<"/r/[id]">)
       <main className="page">
         {study.is_sample && (
           <p className="sample">
-            This is a sample. The answers were written to show how Kyun works and do not come from real people.
+            This is a sample. The answers were written to show how AskWhy works and do not come from real people.
           </p>
         )}
         <h1>{study.title}</h1>

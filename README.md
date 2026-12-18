@@ -1,6 +1,6 @@
-# Kyun (क्यों?)
+# AskWhy
 
-**An AI interviewer that asks why.** You write what you want to understand and share one link. Kyun chats with each person, asks a follow-up when an answer is vague, and then shows the common reasons with the exact words people used.
+**An AI interviewer that asks why.** You write what you want to understand and share one link. AskWhy chats with each person, asks a follow-up when an answer is vague, and then shows the common reasons with the exact words people used.
 
 **Live app:** https://assignment8-neon.vercel.app/  
 
@@ -28,13 +28,13 @@ Real interviews do find the reasons, but they are slow. Someone has to schedule 
 
 Sources: [SiliconANGLE, 10 Aug 2026](https://siliconangle.com/2026/08/10/ai-native-market-research-automation-startup-echovane-raises-1m/), [IT Brief, 10 Aug 2026](https://itbrief.news/story/echovane-raises-usd-1-million-to-speed-market-research), [Inc42 weekly funding report](https://inc42.com/buzz/from-third-wave-coffee-to-matter-indian-startups-raised-over-210-mn-this-week/).
 
-**How Kyun is different.** Echovane does the research for large companies. Kyun is a tool that a student or a small team can use alone in a few minutes. It is made for Hinglish, works on any phone without an app or sign-up, checks every quote in code, and tells you when you have probably heard enough. Kyun is a student project and is not connected to Echovane.
+**How AskWhy is different.** Echovane does the research for large companies. AskWhy is a tool that a student or a small team can use alone in a few minutes. It is made for Hinglish, works on any phone without an app or sign-up, checks every quote in code, and tells you when you have probably heard enough. AskWhy is a student project and is not connected to Echovane.
 
 ## Related open-source project
 
 [Formbricks](https://github.com/formbricks/formbricks) is an open-source survey platform. Most of it is under the **AGPLv3** licence; some packages, such as its survey SDKs, are under **MIT**, and its enterprise folder has a separate licence.
 
-I studied it to understand what survey tools already do well: shareable links, question lists and response dashboards. They collect fixed answers, and Kyun explores the step after that, the follow-up question. **No Formbricks code is used here.** Kyun's own code is under the [MIT licence](LICENSE).
+I studied it to understand what survey tools already do well: shareable links, question lists and response dashboards. They collect fixed answers, and AskWhy explores the step after that, the follow-up question. **No Formbricks code is used here.** AskWhy's own code is under the [MIT licence](LICENSE).
 
 ## Features
 

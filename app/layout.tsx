@@ -7,9 +7,9 @@ import "./globals.css";
 const anek = Anek_Devanagari({ subsets: ["latin", "devanagari"], axes: ["wdth"], display: "swap", variable: "--font-anek" });
 
 export const metadata: Metadata = {
-  title: { default: "Kyun: find out why people do what they do", template: "%s | Kyun" },
+  title: { default: "AskWhy: find out why people do what they do", template: "%s | AskWhy" },
   description:
-    "Kyun interviews people for you over chat, asks why when an answer is vague, and shows the common reasons with the exact words people used.",
+    "AskWhy interviews people for you over chat, asks why when an answer is vague, and shows the common reasons with the exact words people used.",
 };
 
 export const viewport: Viewport = { themeColor: "#ffffff", colorScheme: "light" };

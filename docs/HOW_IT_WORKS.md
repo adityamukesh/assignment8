@@ -1,4 +1,4 @@
-# How Kyun works
+# How AskWhy works
 
 This follows one study from start to finish and names the file that does each job.
 
