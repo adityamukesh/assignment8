@@ -82,8 +82,8 @@ More detail is in [docs/HOW_IT_WORKS.md](docs/HOW_IT_WORKS.md).
 You need Node.js 22.18 or newer and a free [Gemini API key](https://aistudio.google.com/apikey).
 
 ```bash
-git clone https://github.com/adityamukesh/kyun.git
-cd kyun
+git clone https://github.com/adityamukesh/assignment8.git
+cd assignment8
 npm install
 cp .env.example .env.local
 ```
